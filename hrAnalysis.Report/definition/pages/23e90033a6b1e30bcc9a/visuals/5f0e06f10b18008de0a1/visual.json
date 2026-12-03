@@ -117,6 +117,18 @@
                   "Value": "'Arial'"
                 }
               }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": -0.25
+                    }
+                  }
+                }
+              }
             }
           }
         },
@@ -204,8 +216,8 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 8,
-                      "Percent": 0.2
+                      "ColorId": 4,
+                      "Percent": 0.6
                     }
                   }
                 }
