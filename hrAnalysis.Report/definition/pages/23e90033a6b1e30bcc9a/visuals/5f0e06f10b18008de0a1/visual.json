@@ -1,9 +1,9 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "5f0e06f10b18008de0a1",
   "position": {
-    "x": 1363.1496062992126,
-    "y": 672.75590551181108,
+    "x": 1371.6,
+    "y": 680.4,
     "z": 10000,
     "height": 398.11023622047247,
     "width": 549.29133858267721,
@@ -190,6 +190,24 @@
               "expr": {
                 "Literal": {
                   "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 8,
+                      "Percent": 0.2
+                    }
+                  }
                 }
               }
             }
